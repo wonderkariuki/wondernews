@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AstroGround</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Wondernews</h1>
+    <p class="tagline">Astronomy news, with its sources laid bare.</p>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search headlines &amp; sources…" />
+      <button id="refresh" title="Re-crawl every feed (takes ~a minute)">↻</button>
+    </div>
+    <nav class="filters cats" id="cats"></nav>
+    <nav class="filters cov" id="cov">
+      <button data-cov="all" class="active">All coverage</button>
+      <button data-cov="blindspot">Blindspots</button>
+      <button data-cov="covered">Well covered</button>
+    </nav>
+    <p id="status" class="status">Loading…</p>
+  </header>
+  <main id="feed"></main>
+  <script src="app.js"></script>
+</body>
+</html>

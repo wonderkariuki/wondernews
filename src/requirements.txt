@@ -1,0 +1,105 @@
+
+export const SOURCES = [
+
+// Primary 
+  { name: 'NASA', tier: 'primary', url: 'https://www.nasa.gov/feed/' },
+  { name: 'ESA',  tier: 'primary', url: 'https://www.esa.int/rssfeed/TopNews' },
+  { name: 'ESO',  tier: 'primary', url: 'https://www.eso.org/public/news/feed/' },
+  { name: 'NOIRLab', tier: 'primary', url: 'https://noirlab.edu/public/news/feed/' },
+  { name: 'Space.com',  tier: 'pimary', url: 'https://www.space.com/feeds/all' },
+  { name: 'Phys.org', tier: 'primary', url: 'https://phys.org/rss-feed/space-news/astronomy/' },
+  { name: 'Universe Today',  tier: 'primary', url: 'https://www.universetoday.com/feed/' },
+  { name: 'ScienceDaily', tier: 'primary', url: 'https://www.sciencedaily.com/rss/space_time/astronomy.xml' },
+  { name: 'New Scientist', tier: 'primary', url: 'https://www.newscientist.com/subject/space/feed/' },
+  { name: 'NASA JPL', tier: 'primary', url: 'https://www.jpl.nasa.gov/news/' },
+  { name: 'Planetary', tier: 'primary', url: 'https://www.planetary.org/articles' },
+  {name: 'ESO', tier: 'primary', "category": "news", "url": "https://www.eso.org/public/news/feed/"},
+  {name: 'NOIRLab', tier: 'primary', "category": "news", "url": "https://noirlab.edu/public/news/feed/"},
+  {name: 'ESA/Hubble', tier: 'primary', "category": "media", "url": "https://feeds.feedburner.com/esahubble/announcements"},
+  {name: 'ESA/Webb', tier: 'primary', "category": "media", "url": "https://feeds.feedburner.com/esawebb/news/"},
+  {name: 'Hubble POTW', tier: 'primary', "category": "media", "url": "https://feeds.feedburner.com/hubble_potw/"},
+  {name: 'ALMA', tier: 'primary', "category": "news", "url": "https://www.hq.eso.org/sci/facilities/alma/news/rss.xml"},
+  {name: 'NRAO', tier: 'primary', "category": "news", "url": "https://public.nrao.edu/feed/"},  # verify
+  {name: 'SETI Institute', tier: 'primary', "category": "news", "url": "https://phys.org/rss-feed/partners/seti-institute/"},
+  {name: 'Rubin Observatory',tier: 'primary', "category": "news", "url": "https://news.google.com/rss/search?q=site:rubinobservatory.org&hl=en-US&gl=US&ceid=US:en"},  # gnews
+  {name: 'SKA Observatory', tier: "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:skao.int&hl=en-US&gl=US&ceid=US:en"},  # gnews
+  {name: 'Keck Observatory', tier: "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:keckobservatory.org&hl=en-US&gl=US&ceid=US:en"},  # gnews
+  {name: 'Subaru Telescope', tier: "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:subarutelescope.org&hl=en-US&gl=US&ceid=US:en"},  # gnews
+  {name: 'Event Horizon Telescope', "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=%22Event+Horizon+Telescope%22&hl=en-US&gl=US&ceid=US:en"},  # gnews
+  {name: 'LIGO', tier: "primary", "category": "news", "url": "https://news.google.com/rss/search?q=LIGO+gravitational+waves&hl=en-US&gl=US&ceid=US:en"},  # gnews
+  {name: 'Chandra X-ray', tier: "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:chandra.harvard.edu&hl=en-US&gl=US&ceid=US:en"},  # gnews
+  {name: 'Royal Astronomical Society', tier: "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:ras.ac.uk&hl=en-GB&gl=GB&ceid=GB:en"},  # gnews
+  {name: 'IAU', tier: "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:iau.org&hl=en-US&gl=US&ceid=US:en"},  # gnews
+ 
+
+
+// articles 
+  {name: 'Space.com",tier: "press", "category": "news", "url": "https://www.space.com/feeds/all"},
+  {name: 'Phys.org Astronomy',tier: "press", "category": "news", "url": "https://phys.org/rss-feed/space-news/astronomy/"},
+  {name: 'Phys.org Space', tier: "press", "category": "news", "url": "https://phys.org/rss-feed/space-news/"},
+  {name: 'Phys.org Planetary', tier: "press", "category": "news", "url": "https://phys.org/rss-feed/space-news/planetary-sciences/"},
+  {name: 'Universe Today', tier: "press", "category": "news", "url": "https://www.universetoday.com/feed/"},
+  {name: 'ScienceDaily Space', tier: "press", "category": "news", "url": "https://www.sciencedaily.com/rss/space_time.xml"},
+  {name: 'ScienceDaily Astronomy', tier: "press", "category": "news", "url": "https://www.sciencedaily.com/rss/space_time/astronomy.xml"},
+  {name: 'New Scientist Space', tier: "press", "category": "news", "url": "https://www.newscientist.com/subject/space/feed/"},
+  {name: 'Science News', tier: "press", "category": "news", "url": "https://www.sciencenews.org/feed"},
+  {name: 'Quanta Magazine', tier: "press", "category": "news", "url": "https://api.quantamagazine.org/feed/"},
+  {name: 'Ars Technica Science', tier: "press", "category": "news", "url":"https://feeds.arstechnica.com/arstechnica/science"},
+  {name: 'Live Science Space', tier: "press", "category": "news", "url": "https://www.livescience.com/feeds/all"},
+  {name: 'Cosmos Magazine',  tier: "press", "category": "news", "url": "https://news.google.com/rss/search?q=site:cosmosmagazine.com&hl=en-US&gl=US&ceid=US:en"},  # gnews (Cloudflare blocks native feed)
+  {name: 'Astronomy.com',  tier: "press", "category": "news", "url": "https://www.astronomy.com/feed/"},
+  {name: 'Physics World',  tier: "press", "category":="news", "url": "https://physicsworld.com/c/astronomy-space/feed/"},  # verify
+  {name: 'Planetary Society', tier: "press", "category": "news", "url": "https://www.planetary.org/rss/articles"},
+  {name: 'Scientific American', tier: "press", "category": "news", "url": "https://news.google.com/rss/search?q=site:scientificamerican.com+space+OR+astronomy&hl=en-US&gl=US&ceid=US:en"},  # gnews
+ 
+ 
+  
+  // Papers
+  { name: 'meerkat', tier: 'papers', url: ' https://scixplorer.org/public-libraries/wmc9yO6IQ3mUZCPx7MQRxg' },
+  { name: 'ADS', tier: 'papers', url: ' https://scixplorer.org/?fromADS=true&ads_compat=1' },
+  { name: 'Astrobites', tier: 'papers', url: ' https://astrobites.org/?googsrc=ai-uk' },
+  { name: 'Royal Academy of sciences', tier: 'papers', url: '  https://ras.ac.uk/journals' },
+  { name: 'arXiv astro-ph', tier: "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph"},
+  { name: 'arXiv astro-ph.GA', tier: "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph.GA"},
+  { name: 'arXiv astro-ph.CO', tier: "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph.CO"},
+  { name: 'arXiv astro-ph.EP', tier: "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph.EP"},
+  { name: 'arXiv astro-ph.HE', tier: "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph.HE"},
+  { name: 'arXiv astro-ph.SR', tier: "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph.SR"},
+  { name: 'arXiv astro-ph.IM', tier: "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph.IM"},
+  { name: 'arXiv gr-qc', tier: "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/gr-qc"},
+  { name: 'Nature Astronomy', tier: "primary", "category": "papers", "url": "https://www.nature.com/natastron.rss"},
+  { name: 'AAS Nova', tier: "primary", "category": "papers", "url": "https://aasnova.org/feed/"},
+
+//  African 
+  { name: 'KSA', tier:'african ', url:'https://ksa.go.ke/'},
+  { name: 'Space in africa', tier:'african ', url:'https://spaceinafrica.com/news/'},
+  { name: 'African Space Agency', tier:'african ', url:'https://africanspaceagency.org/'},
+  { name: 'Nasrda', tier:'african', url:'https://central.nasrda.gov.ng/'},
+  { name: 'Eygpt space agency', tier:'african', url:'https://egsa.gov.eg/'},
+  
+  
+
+  // stargazing 
+  { name: 'Sky & Telescope', tier: 'stargazing', url: 'https://skyandtelescope.org/feed/' },
+  { name: 'Sky Live', tier: 'stargazing', url: 'https://theskylive.com/#google_vignette' },
+  { name: 'Bbc nightsky ', tier: 'stargazing', url: 'https://www.skyatnightmagazine.com/news' },
+  { name: 'Star walk ', tier: 'stargazing', url: 'https://starwalk.space/en/news' },
+  { name: 'Earth Sky ', tier: 'stargazing', url: 'https://earthsky.org/' },
+  {name: "Astronomy Now", tier: "press", "category": "stargazing", "url": "https://astronomynow.com/feed/"}, 
+
+//media
+  { name: 'APOD NASA ', tier: 'stargazing', url: 'https://apod.nasa.gov/' },
+  { name: 'esahubble ', tier: 'stargazing', url: ' https://esahubble.org/' },
+  { name: 'esahubble ', tier: 'stargazing', url: ' https://esahubble.org/' },
+
+
+
+//spaceflight
+  {name: 'SpaceNews', tier: 'press', "category": "industry", "url": "https://spacenews.com/feed/"},
+  {name: 'Spaceflight Now', tier: 'press', "category": "industry", "url": "https://spaceflightnow.com/feed/"},
+  {name: 'NASASpaceflight', tier: 'press', "category": "industry", "url": "https://www.nasaspaceflight.com/feed/"},
+  {name: 'The Space Review', tier: 'press', "category": "industry", "url": "https://www.thespacereview.com/articles.xml"},
+  {name: 'SpaceDaily', tier: 'press', "category": "industry", "url": "http://www.spacedaily.com/spacedaily.xml"},
+
+
+];
