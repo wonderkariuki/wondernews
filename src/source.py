@@ -85,7 +85,7 @@ SOURCES = [
     {"name": "Astropix", "tier": "primary", "category": "media", "url": "https://www.astropix.org/browse"},
     {"name": "Hubble", "tier": "primary", "category": "media", "url":"https://esahubble.org/images/"},
     {"name": "Webb", "tier": "primary", "category": "media", "url":" https://esawebb.org/images/"},
-    {"name": "Noirlab", "tier": "primary", "category": "media", "url":"https://noirlab.edu/public/images/"}, https://hess-experiment.eu/news/
+    {"name": "Noirlab", "tier": "primary", "category": "media", "url":"https://noirlab.edu/public/images/"},
    
     # AFRICAN space
     {"name": "Space in Africa",  "tier": "press",   "category": "african", "url": "https://spaceinafrica.com/feed/"}, 
