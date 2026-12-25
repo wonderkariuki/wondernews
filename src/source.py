@@ -69,15 +69,15 @@ SOURCES = [
     {"name": "Spaceflight Now", "tier": "press", "category": "industry", "url": "https://spaceflightnow.com/feed/"},
     {"name": "NASASpaceflight", "tier": "press", "category": "industry", "url": "https://www.nasaspaceflight.com/feed/"},
     {"name": "The Space Review", "tier": "press", "category": "industry", "url": "https://www.thespacereview.com/articles.xml"},
-    {"name": "SpaceDaily", "tier": "press", "category": "industry", "url": "http://www.spacedaily.com/spacedaily.xml"},  # verify
+    {"name": "SpaceDaily", "tier": "press", "category": "industry", "url": "http://www.spacedaily.com/spacedaily.xml"},  
 
     # PRESS ·(stargazing) 
     {"name": "Sky & Telescope", "tier": "press", "category": "stargazing", "url": "https://skyandtelescope.org/feed/"},
     {"name": "EarthSky",  "tier": "press", "category": "stargazing", "url": "https://earthsky.org/feed/"},
-    {"name": "Astronomy Now", "tier": "press", "category": "stargazing", "url": "https://astronomynow.com/feed/"},  # verify
-    {"name": "BBC Sky at Night", "tier": "press", "category": "stargazing", "url": "https://news.google.com/rss/search?q=site:skyatnightmagazine.com&hl=en-GB&gl=GB&ceid=GB:en"},  # gnews
-    {"name": "Star Walk", "tier": "press", "category": "stargazing", "url": "https://news.google.com/rss/search?q=site:starwalk.space&hl=en-US&gl=US&ceid=US:en"},  # gnews (site has no RSS)
-    {"name": "The Sky Live", "tier": "press", "category": "stargazing", "url": "https://news.google.com/rss/search?q=%22The+Sky+Live%22+astronomy&hl=en-US&gl=US&ceid=US:en"},  # gnews (sky-chart tool; feed may be thin)
+    {"name": "Astronomy Now", "tier": "press", "category": "stargazing", "url": "https://astronomynow.com/feed/"},  
+    {"name": "BBC Sky at Night", "tier": "press", "category": "stargazing", "url": "https://news.google.com/rss/search?q=site:skyatnightmagazine.com&hl=en-GB&gl=GB&ceid=GB:en"},  
+    {"name": "Star Walk", "tier": "press", "category": "stargazing", "url": "https://news.google.com/rss/search?q=site:starwalk.space&hl=en-US&gl=US&ceid=US:en"},  
+    {"name": "The Sky Live", "tier": "press", "category": "stargazing", "url": "https://news.google.com/rss/search?q=%22The+Sky+Live%22+astronomy&hl=en-US&gl=US&ceid=US:en"},  
 
     # PRIMARY (media) 
     {"name": "APOD", "tier": "primary", "category": "media", "url": "https://science.nasa.gov/feed/apod-basic/"},
@@ -85,14 +85,17 @@ SOURCES = [
     {"name": "Astropix", "tier": "primary", "category": "media", "url": "https://www.astropix.org/browse"},
     {"name": "Hubble", "tier": "primary", "category": "media", "url":"https://esahubble.org/images/"},
     {"name": "Webb", "tier": "primary", "category": "media", "url":" https://esawebb.org/images/"},
-    {"name": "Noirlab", "tier": "primary", "category": "media", "url":"https://noirlab.edu/public/images/"}, 
+    {"name": "Noirlab", "tier": "primary", "category": "media", "url":"https://noirlab.edu/public/images/"}, https://hess-experiment.eu/news/
    
     # AFRICAN space
     {"name": "Space in Africa",  "tier": "press",   "category": "african", "url": "https://spaceinafrica.com/feed/"}, 
-    {"name": "Kenya Space Agency", "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=site:ksa.go.ke&hl=en-KE&gl=KE&ceid=KE:en"},  # gnews
-    {"name": "KSA coverage",  "tier": "press",   "category": "african", "url": "https://news.google.com/rss/search?q=%22Kenya+Space+Agency%22&hl=en-KE&gl=KE&ceid=KE:en"},  # gnews
-    {"name": "SANSA (S. Africa)",  "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=site:sansa.org.za&hl=en-US&gl=US&ceid=US:en"},  # gnews
-    {"name": "African Space Agency",  "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=%22African+Space+Agency%22&hl=en-US&gl=US&ceid=US:en"},  # gnews
-    {"name": "NASRDA (Nigeria)", "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=NASRDA+OR+%22Nigeria+space+agency%22&hl=en-US&gl=US&ceid=US:en"},  # gnews
-    {"name": "Egyptian Space Agency", "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=%22Egyptian+Space+Agency%22&hl=en-US&gl=US&ceid=US:en"},  # gnews
+    {"name": "Kenya Space Agency", "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=site:ksa.go.ke&hl=en-KE&gl=KE&ceid=KE:en"}, 
+    {"name": "KSA coverage",  "tier": "press",   "category": "african", "url": "https://news.google.com/rss/search?q=%22Kenya+Space+Agency%22&hl=en-KE&gl=KE&ceid=KE:en"}, 
+    {"name": "SANSA (S. Africa)",  "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=site:sansa.org.za&hl=en-US&gl=US&ceid=US:en"},  
+    {"name": "African Space Agency",  "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=%22African+Space+Agency%22&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "NASRDA (Nigeria)", "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=NASRDA+OR+%22Nigeria+space+agency%22&hl=en-US&gl=US&ceid=US:en"},  
+    {"name": "Egyptian Space Agency", "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=%22Egyptian+Space+Agency%22&hl=en-US&gl=US&ceid=US:en"},  
+    {"name": "Sarao", "tier": "primary", "category": "african", "url": "https://www.sarao.ac.za/media-releases/"},
+    {"name": "Tart telescope", "tier": "primary", "category": "african", "url": "https://tart.elec.ac.nz/blog"},
+    {"name": "HESS", "tier": "primary", "category": "african", "url": "https://hess-experiment.eu/news/"},
 ]
