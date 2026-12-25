@@ -2,6 +2,10 @@
 const state = { data: null, cat: "all", cov: "all", q: "" };
 const LIMIT = 250;
 
+// On your computer, server.py answers /api/feed. Online there is no Python server:
+// GitHub rebuilds feed.json on a schedule and the page just reads that file.
+const LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
+
 // Your three headline categories, in order, plus any extras you tagged.
 const CAT_LABELS = {
   news: "Main articles", papers: "Papers", stargazing: "Stargazing",
@@ -25,14 +29,16 @@ async function load(refresh = false) {
     ? "Re-crawling every feed… this takes about a minute."
     : "Loading…";
   try {
-    const res = await fetch("/api/feed" + (refresh ? "?refresh=1" : ""));
+    const res = await fetch(LOCAL ? "/api/feed" + (refresh ? "?refresh=1" : "") : "feed.json");
     const data = await res.json();
     if (data.error) { status.textContent = "Error: " + data.error; return; }
     state.data = data;
     buildCategoryTabs();
     render();
   } catch (e) {
-    status.textContent = "Could not reach the server. Is server.py running?";
+    status.textContent = LOCAL
+      ? "Could not reach the server. Is server.py running?"
+      : "Could not load the news. Please try again later.";
   }
 }
 
@@ -90,7 +96,7 @@ function render() {
   const extra = all.length - shown.length;
   document.getElementById("status").textContent =
     `${all.length} stories · ${d.articles} articles · ${d.dropped_duplicates} duplicates removed · ` +
-    `updated ${new Date(d.generated).toLocaleTimeString()}`;
+    `updated ${new Date(d.generated).toLocaleString()}`;
   document.getElementById("feed").innerHTML =
     (shown.map(cardHTML).join("") || `<p class="empty">No stories match.</p>`) +
     (extra > 0 ? `<p class="empty">+${extra} more — narrow with search or a filter.</p>` : "");
@@ -123,6 +129,8 @@ document.querySelectorAll("#cov [data-cov]").forEach(btn =>
   }));
 document.getElementById("search")
   .addEventListener("input", e => { state.q = e.target.value; render(); });
-document.getElementById("refresh").addEventListener("click", () => load(true));
+const refreshBtn = document.getElementById("refresh");
+if (LOCAL) refreshBtn.addEventListener("click", () => load(true));
+else refreshBtn.remove();   // visitors cannot start a crawl
 
 load();

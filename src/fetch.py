@@ -8,7 +8,7 @@ from importlib import import_module
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
-sources = import_module("sources")
+sources = import_module("source")
 
 SOURCES = sources.SOURCES
 

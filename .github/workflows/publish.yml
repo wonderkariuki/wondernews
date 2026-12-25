@@ -1,0 +1,57 @@
+name: Publish Wondernews
+
+on:
+  push:
+    branches: [master, main]
+  schedule:
+    # Times are UTC: 08:17 and 18:17 in Nairobi.
+    - cron: "17 5,15 * * *"
+  workflow_dispatch:        # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Crawl the feeds
+        run: python src/aggregate.py
+
+      - name: Stop if the crawl came back nearly empty
+        run: |
+          python - <<'PY'
+          import json, sys
+          n = json.load(open("src/feed.json", encoding="utf-8"))["articles"]
+          print(n, "articles")
+          if n < 200:
+              sys.exit("Too few articles. Keeping the version that is already online.")
+          PY
+
+      - name: Put the feed next to the page
+        run: cp src/feed.json public/feed.json
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+      - id: deploy
+        uses: actions/deploy-pages@v5

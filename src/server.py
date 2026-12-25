@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT))
 
 import aggregate
 
-# server.py lives in src/, but public/ is its sibling (../public), not inside it.
+
 PUBLIC = ROOT.parent / "public"
 PORT = 8000
 
@@ -60,7 +60,7 @@ if __name__ == "__main__":
         aggregate.build_and_save()
 
     httpd = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
-    print(f"AstroGround -> http://127.0.0.1:{PORT}   (Ctrl+C to stop)")
+    print(f"Wondernews -> http://127.0.0.1:{PORT}   (Ctrl+C to stop)")
     try:
         httpd.serve_forever()
     except KeyboardInterrupt:

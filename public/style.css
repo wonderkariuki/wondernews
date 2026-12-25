@@ -1,7 +1,7 @@
 :root {
-  --bg: #0a0e17; --panel: #141a28; --line: #263147;
-  --text: #e6ecf5; --muted: #8a97b1; --accent: #5aa9ff;
-  --primary: #39d98a; --press: #ffb55a; --warn: #ff6b6b;
+  --bg: #28111a; --panel: #412135; --line: #263147;
+  --text: #e6ecf5; --muted: #bd8fe8; --accent: #ee09a9;
+  --primary: #8f5589; --press: #ff5adb; --warn: #f36bff;
 }
 * { box-sizing: border-box; }
 body {
