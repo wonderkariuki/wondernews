@@ -2,21 +2,18 @@
 const state = { data: null, cat: "all", cov: "all", q: "" };
 const LIMIT = 250;
 
-// On your computer, server.py answers /api/feed. Online there is no Python server:
-// GitHub rebuilds feed.json on a schedule and the page just reads that file.
 const LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
 
 // Your three headline categories, in order, plus any extras you tagged.
 const CAT_LABELS = {
   news: "Main articles", papers: "Papers", stargazing: "Stargazing",
-  media: "Media", african: "African space", industry: "Industry",
+  media: "Media", african: "African space", industry: "Space Industry",
 };
 const CAT_ORDER = ["news", "papers", "stargazing"];
 
 const esc = (s = "") => s.replace(/[&<>"']/g, c =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-// A story's single "home" category = the one most of its articles share.
 function dominant(cats) {
   let best = "news", n = -1;
   for (const [k, v] of Object.entries(cats || {})) if (v > n) { n = v; best = k; }
@@ -56,10 +53,10 @@ function matches(s) {
 }
 
 const BADGE = {
-  "blindspot-science": { label: "🔭 Science blindspot", cls: "b-science" },
-  "press-only":        { label: "📰 Press-only",        cls: "b-press" },
-  "well-covered":      { label: "✅ Well covered",       cls: "b-ok" },
-  "single":            { label: "• Single source",      cls: "b-single" },
+  "blindspot-science": { label: " Science blindspot", cls: "b-science" },
+  "press-only":        { label: " Press-only",        cls: "b-press" },
+  "well-covered":      { label: " Well covered",       cls: "b-ok" },
+  "single":            { label: " Single source",      cls: "b-single" },
 };
 
 function cardHTML(s) {
@@ -102,7 +99,7 @@ function render() {
     (extra > 0 ? `<p class="empty">+${extra} more — narrow with search or a filter.</p>` : "");
 }
 
-// Category tabs: All, then your three in order, then any other tags present.
+
 function buildCategoryTabs() {
   const present = new Set();
   for (const s of state.data.stories) present.add(dominant(s.categories));
@@ -131,6 +128,6 @@ document.getElementById("search")
   .addEventListener("input", e => { state.q = e.target.value; render(); });
 const refreshBtn = document.getElementById("refresh");
 if (LOCAL) refreshBtn.addEventListener("click", () => load(true));
-else refreshBtn.remove();   // visitors cannot start a crawl
+else refreshBtn.remove(); 
 
 load();
