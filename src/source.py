@@ -19,19 +19,19 @@ SOURCES = [
     {"name": "ESA/Webb","tier": "primary", "category": "media", "url": "https://feeds.feedburner.com/esawebb/news/"},
     {"name": "Hubble POTW","tier": "primary", "category": "media", "url": "https://feeds.feedburner.com/hubble_potw/"},
     {"name": "ALMA","tier": "primary", "category": "news", "url": "https://www.hq.eso.org/sci/facilities/alma/news/rss.xml"},
-    {"name": "NRAO","tier": "primary", "category": "news", "url": "https://public.nrao.edu/feed/"},  # verify
     {"name": "SETI Institute",   "tier": "primary", "category": "news", "url": "https://phys.org/rss-feed/partners/seti-institute/"},
     {"name": "Rubin Observatory", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:rubinobservatory.org&hl=en-US&gl=US&ceid=US:en"},  # gnews
-    {"name": "SKA Observatory",  "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:skao.int&hl=en-US&gl=US&ceid=US:en"},  # gnews
+    {"name": "SKA Observatory",  "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:skao.int&hl=en-US&gl=US&ceid=US:en"},  
     {"name": "Keck Observatory", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:keckobservatory.org&hl=en-US&gl=US&ceid=US:en"},  # gnews
     {"name": "Subaru Telescope", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:subarutelescope.org&hl=en-US&gl=US&ceid=US:en"},  # gnews
     {"name": "Event Horizon Telescope", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=%22Event+Horizon+Telescope%22&hl=en-US&gl=US&ceid=US:en"},  # gnews
-    {"name": "LIGO", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=LIGO+gravitational+waves&hl=en-US&gl=US&ceid=US:en"},  # gnews
+    {"name": "LIGO", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=LIGO+gravitational+waves&hl=en-US&gl=US&ceid=US:en"}, 
     {"name": "Chandra X-ray", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:chandra.harvard.edu&hl=en-US&gl=US&ceid=US:en"},  # gnews
     {"name": "Royal Astronomical Society", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:ras.ac.uk&hl=en-GB&gl=GB&ceid=GB:en"},  # gnews
-    {"name": "IAU", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:iau.org&hl=en-US&gl=US&ceid=US:en"},  # gnews
-
-    #  PRIMARY (papers & journals)
+    {"name": "IAU", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:iau.org&hl=en-US&gl=US&ceid=US:en"}, 
+    {"name": "Sarao", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:sarao.ac.za&hl=en-ZA&gl=ZA&ceid=ZA:en"},
+    {"name": "MeerKAT coverage", "tier": "press", "category": "news", "url": "https://news.google.com/rss/search?q=MeerKAT+telescope+when:30d&hl=en-ZA&gl=ZA&ceid=ZA:en"}, 
+    #PRIMARY (papers & journals)
     {"name": "arXiv astro-ph", "tier": "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph"},
     {"name": "arXiv astro-ph.GA", "tier": "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph.GA"},
     {"name": "arXiv astro-ph.CO","tier": "primary", "category": "papers", "url": "https://rss.arxiv.org/rss/astro-ph.CO"},
@@ -85,8 +85,7 @@ SOURCES = [
     {"name": "Astropix", "tier": "primary", "category": "media", "url": "https://www.astropix.org/browse"},
     {"name": "Hubble", "tier": "primary", "category": "media", "url":"https://esahubble.org/images/"},
     {"name": "Webb", "tier": "primary", "category": "media", "url":" https://esawebb.org/images/"},
-    {"name": "Noirlab", "tier": "primary", "category": "media", "url":"https://noirlab.edu/public/images/"}, https://hess-experiment.eu/news/
-   
+    {"name": "Noirlab", "tier": "primary", "category": "media", "url":"https://noirlab.edu/public/images/"},
     # AFRICAN space
     {"name": "Space in Africa",  "tier": "press",   "category": "african", "url": "https://spaceinafrica.com/feed/"}, 
     {"name": "Kenya Space Agency", "tier": "primary", "category": "african", "url": "https://news.google.com/rss/search?q=site:ksa.go.ke&hl=en-KE&gl=KE&ceid=KE:en"}, 
@@ -98,4 +97,6 @@ SOURCES = [
     {"name": "Sarao", "tier": "primary", "category": "african", "url": "https://www.sarao.ac.za/media-releases/"},
     {"name": "Tart telescope", "tier": "primary", "category": "african", "url": "https://tart.elec.ac.nz/blog"},
     {"name": "HESS", "tier": "primary", "category": "african", "url": "https://hess-experiment.eu/news/"},
+    {"name": "Sarao", "tier": "primary", "category": "news", "url": "https://news.google.com/rss/search?q=site:sarao.ac.za&hl=en-ZA&gl=ZA&ceid=ZA:en"},
+    {"name": "MeerKAT coverage", "tier": "press", "category": "news", "url": "https://news.google.com/rss/search?q=MeerKAT+telescope+when:30d&hl=en-ZA&gl=ZA&ceid=ZA:en"}, 
 ]
